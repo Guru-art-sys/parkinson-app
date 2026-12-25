@@ -1,5 +1,5 @@
 // アプリを更新したら、この番号を変える（build.mjs は自動で変える）
-const CACHE = 'parkinson-app-v930ca08f0d6c';
+const CACHE = 'parkinson-app-v490837a5eb83';
 const FILES = ['./', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
